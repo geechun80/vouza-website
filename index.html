@@ -888,9 +888,10 @@
     }
     .showroom-photos {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: 1fr 1fr;   /* exactly two: the full-width caption stops auto-fit from collapsing an empty third track */
       gap: 20px;
     }
+    @media (max-width: 640px) { .showroom-photos { grid-template-columns: 1fr; } }
     .showroom-photos .office-full-photo { height: auto; }
     .office-photo-caption { grid-column: 1 / -1; margin-top: -6px; text-align: center; font-size: 0.8rem; color: var(--muted); }
     .office-addresses {
