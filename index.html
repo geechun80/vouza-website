@@ -886,6 +886,13 @@
       border: 1px solid var(--card-border);
       box-shadow: 0 20px 60px rgba(0,0,0,0.4);
     }
+    .showroom-photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .showroom-photos .office-full-photo { height: auto; }
+    .office-photo-caption { grid-column: 1 / -1; margin-top: -6px; text-align: center; font-size: 0.8rem; color: var(--muted); }
     .office-addresses {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -2566,12 +2573,17 @@
 <!-- ── OUR OFFICES ──────────────────────────────────── -->
 <section id="offices">
   <div class="section-header center">
-    <div class="section-label" data-i18n="offices.label">Our Offices</div>
-    <h2 class="section-title" data-i18n="offices.title">Two Countries.<br><span class="grad-text">One Regional Team.</span></h2>
-    <p class="section-desc" data-i18n="offices.desc">Vouza operates from offices in Singapore and Malaysia, serving clients across Southeast Asia.</p>
+    <div class="section-label" data-i18n="offices.label">Our Office &amp; Showroom</div>
+    <h2 class="section-title" data-i18n="offices.title">Based in Singapore.<br><span class="grad-text">Serving Southeast Asia.</span></h2>
+    <p class="section-desc" data-i18n="offices.desc">Vouza operates from its office and AI &amp; Robotics showroom in Woodlands, Singapore, serving clients in Malaysia and across Southeast Asia.</p>
   </div>
   <div class="office-photo-wrap">
     <img src="office-images/singapore-office-full.webp" alt="Vouza Singapore Office — Primz Bizhub, 21 Woodlands Close" loading="lazy" decoding="async" class="office-full-photo">
+  </div>
+  <div class="office-photo-wrap showroom-photos">
+    <img src="office-images/vouza-showroom-1.webp" alt="Vouza AI &amp; Robotics Showroom — robotics R&amp;D zone, 23 Woodlands Industrial Park E1, Singapore" width="1376" height="768" loading="lazy" decoding="async" class="office-full-photo">
+    <img src="office-images/vouza-showroom-2.webp" alt="Vouza AI &amp; Robotics Showroom — local LLM and AI development area, 23 Woodlands Industrial Park E1, Singapore" width="1376" height="768" loading="lazy" decoding="async" class="office-full-photo">
+    <p class="office-photo-caption" data-i18n="offices.showroom.caption">Showroom concept visual</p>
   </div>
   <div class="office-addresses">
     <div class="office-address-block">
@@ -2580,9 +2592,9 @@
       <a href="https://www.google.com/maps/search/?api=1&query=21+Woodlands+Cl%2C+Singapore+737854" target="_blank" rel="noopener noreferrer" class="product-cta" data-i18n="offices.directions">Get Directions →</a>
     </div>
     <div class="office-address-block">
-      <h4 data-i18n="offices.my.title">🇲🇾 Malaysia Office</h4>
-      <p>10G, Jalan SP 3/5, Taman Saujana Puchong, 47100 Puchong, Selangor, Malaysia</p>
-      <a href="https://www.google.com/maps/search/?api=1&query=10G%2C+Jalan+SP+3%2F5%2C+Taman+Saujana+Puchong%2C+47100+Puchong%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener noreferrer" class="product-cta" data-i18n="offices.directions">Get Directions →</a>
+      <h4 data-i18n="offices.showroom.title">🇸🇬 AI &amp; Robotics Showroom</h4>
+      <p>23 Woodlands Industrial Park E1, Singapore 757741</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=23+Woodlands+Industrial+Park+E1%2C+Singapore+757741" target="_blank" rel="noopener noreferrer" class="product-cta" data-i18n="offices.directions">Get Directions →</a>
     </div>
   </div>
 </section>
@@ -2599,8 +2611,8 @@
       <div class="info-item">
         <div class="info-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></div>
         <div>
-          <h4 data-i18n="contact.info.offices">Offices</h4>
-          <p><span data-i18n="contact.info.officesVal">Singapore &amp; Malaysia</span> — <a href="#offices" style="color:inherit;text-decoration:underline;" data-i18n="contact.info.seeAddresses">see addresses ↓</a></p>
+          <h4 data-i18n="contact.info.offices">Office &amp; Showroom</h4>
+          <p><span data-i18n="contact.info.officesVal">Singapore</span> — <a href="#offices" style="color:inherit;text-decoration:underline;" data-i18n="contact.info.seeAddresses">see addresses ↓</a></p>
         </div>
       </div>
       <div class="info-item">
@@ -3222,18 +3234,19 @@
       'cta2.cta1': '开启对话',
       'cta2.cta2': '查看所有解决方案',
 
-      'offices.label': '我们的办公室',
-      'offices.title': '两个国家。<br><span class="grad-text">一支区域团队。</span>',
-      'offices.desc': 'Vouza 在新加坡与马来西亚设有办公室，服务东南亚各地客户。',
+      'offices.label': '我们的办公室与展厅',
+      'offices.title': '立足新加坡。<br><span class="grad-text">服务东南亚。</span>',
+      'offices.desc': 'Vouza 的办公室及 AI 与机器人展厅设于新加坡兀兰，服务马来西亚及东南亚各地客户。',
       'offices.sg.title': '🇸🇬 新加坡办公室',
-      'offices.my.title': '🇲🇾 马来西亚办公室',
+      'offices.showroom.title': '🇸🇬 AI 与机器人展厅',
+      'offices.showroom.caption': '展厅概念图',
       'offices.directions': '获取路线 →',
 
       'contact.label': '联系我们',
       'contact.title': '准备好<br><span class="grad-text">转型您的业务了吗？</span>',
       'contact.desc': '联系我们的团队。我们将协助您为企业找到合适的 AI 解决方案。',
-      'contact.info.offices': '办公室',
-      'contact.info.officesVal': '新加坡与马来西亚',
+      'contact.info.offices': '办公室与展厅',
+      'contact.info.officesVal': '新加坡',
       'contact.info.seeAddresses': '查看地址 ↓',
       'contact.info.email': '邮箱',
       'contact.info.whatsapp': 'WhatsApp',
