@@ -1834,6 +1834,24 @@
       margin: 0 auto;
       text-align: left;
     }
+    /* ── HUMANOID ROBOTS EXPLAINER ──── */
+    .v1-hero-img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:16px; border:1px solid var(--card-border); box-shadow:0 20px 60px rgba(0,0,0,0.4); background:#e9eef3; }
+    .v1-gallery { max-width:1200px; margin:72px auto 0; }
+    .v1-sub { font-size:1.15rem; font-weight:700; margin:0 0 20px; }
+    .v1-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .v1-grid + .v1-grid { margin-top:20px; }
+    .v1-tile { margin:0; border-radius:14px; overflow:hidden; border:1px solid var(--card-border); background:#e9eef3; position:relative; }
+    .v1-tile img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+    .v1-tile:hover img { transform:scale(1.04); }
+    .v1-grid.portrait .v1-tile { aspect-ratio:4/5; }
+    .v1-grid.wide .v1-tile { aspect-ratio:16/10; }
+    .v1-tile figcaption { position:absolute; left:12px; bottom:12px; padding:5px 12px; border-radius:100px; font-size:0.78rem; font-weight:600; color:#0b1a22; background:rgba(255,255,255,0.85); backdrop-filter:blur(6px); }
+    .v1-exploded { max-width:1200px; margin:72px auto 0; }
+    .v1-exploded img { width:100%; height:auto; border-radius:16px; border:1px solid var(--card-border); box-shadow:0 20px 60px rgba(0,0,0,0.4); display:block; }
+    .v1-note { max-width:1200px; margin:18px auto 0; text-align:center; font-size:0.8rem; color:var(--muted); }
+    html[lang="zh-CN"] .v1-en { display:none; }
+    html:not([lang="zh-CN"]) .v1-zh { display:none; }
+    @media (max-width: 768px) { .v1-grid { grid-template-columns:1fr 1fr; } .v1-grid.wide { grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
@@ -2069,6 +2087,50 @@
       <img src="product-images/rapid-prototyping.webp" alt="Vouza AI Rapid Prototyping Lab — AI, hardware, and 3D printing" loading="lazy" decoding="async" style="width:100%;border-radius:16px;border:1px solid var(--card-border);box-shadow:0 20px 60px rgba(0,0,0,0.4);">
     </div>
   </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── HUMANOID ROBOTS EXPLAINER ──────────────────────── -->
+<section id="humanoid-robots">
+  <div class="product-detail-inner">
+    <div>
+      <img class="v1-hero-img" src="product-images/humanoid/humanoid-threequarter-portrait.webp" alt="Humanoid robot concept, three-quarter view (3D render)" loading="lazy" decoding="async" width="1200" height="1500">
+    </div>
+    <div>
+      <div class="section-label" data-i18n="products.v1.label">Humanoid Robots</div>
+      <h2 class="section-title" data-i18n="products.v1.title">What Is a<br><span class="grad-text">Humanoid Robot?</span></h2>
+      <p class="section-desc" style="max-width:100%;margin-bottom:24px;" data-i18n="products.v1.desc">A humanoid robot has a human-like body: a head, a torso, two arms and two legs. That shape lets it work in places built for people, such as walking through doorways, using ordinary tools and talking with customers face to face. The 3D concept on this page shows how one is put together.</p>
+      <ul style="list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:10px;">
+        <li style="display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:0.9rem;line-height:1.6;"><span style="color:var(--cyan);flex-shrink:0;">✓</span><span data-i18n="products.v1.bullet1">Head: a display face, cameras and sensors to see and interact</span></li>
+        <li style="display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:0.9rem;line-height:1.6;"><span style="color:var(--cyan);flex-shrink:0;">✓</span><span data-i18n="products.v1.bullet2">Hands: dexterous fingers to grip and handle everyday objects</span></li>
+        <li style="display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:0.9rem;line-height:1.6;"><span style="color:var(--cyan);flex-shrink:0;">✓</span><span data-i18n="products.v1.bullet3">Joints: motor actuators at the shoulders, elbows, hips and knees</span></li>
+        <li style="display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:0.9rem;line-height:1.6;"><span style="color:var(--cyan);flex-shrink:0;">✓</span><span data-i18n="products.v1.bullet4">Torso: the AI &ldquo;brain&rdquo; (compute unit) and the battery pack</span></li>
+      </ul>
+      <a href="index.html?solution=Robotics%20Solutions#contact" class="btn btn-primary btn-lg" data-i18n="products.v1.cta">Talk to Us About Robotics →</a>
+    </div>
+  </div>
+
+  <div class="v1-gallery">
+    <h3 class="v1-sub" data-i18n="products.v1.galleryTitle">Every angle</h3>
+    <div class="v1-grid portrait">
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-front-portrait.webp" alt="Humanoid robot concept, front view" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap1">Front</figcaption></figure>
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-side-portrait.webp" alt="Humanoid robot concept, side view" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap2">Side</figcaption></figure>
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-rear-portrait.webp" alt="Humanoid robot concept, rear view" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap3">Rear</figcaption></figure>
+    </div>
+    <div class="v1-grid wide">
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-head-close.webp" alt="Humanoid robot concept: head with display face and sensors" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap4">Head &amp; sensors</figcaption></figure>
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-hand-close.webp" alt="Humanoid robot concept: dexterous five-finger hand" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap5">Dexterous hand</figcaption></figure>
+      <figure class="v1-tile"><img src="product-images/humanoid/humanoid-joint-close.webp" alt="Humanoid robot concept: internal shoulder and elbow actuators" loading="lazy" decoding="async"><figcaption data-i18n="products.v1.cap6">Shoulder &amp; elbow actuators</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="v1-exploded">
+    <h3 class="v1-sub" data-i18n="products.v1.explodedTitle">Inside a humanoid: exploded view</h3>
+    <img class="v1-en" src="product-images/humanoid/humanoid-exploded-labeled-en.webp" alt="Humanoid robot exploded view with labelled parts" loading="lazy" decoding="async" width="1920" height="1080">
+    <img class="v1-zh" src="product-images/humanoid/humanoid-exploded-labeled-zh.webp" alt="人形机器人爆炸视图" loading="lazy" decoding="async" width="1920" height="1080">
+  </div>
+  <p class="v1-note" data-i18n="products.v1.note">Illustrative 3D concept, created to explain how humanoid robots work. It is not a specific product.</p>
 </section>
 
 <div class="divider"></div>
@@ -2393,6 +2455,24 @@
       'products.prototyping.desc2': '从定制外壳、机械部件到传感器支架、机器人与智能设备,这项能力让我们能够快速制作原型、测试并完善与我们 AI 软件平台集成的硬件。',
       'products.prototyping.highlight': 'AI + 软件 + 硬件 + 快速原型开发 = 从创意到可用方案。',
       'products.prototyping.cta': '联系我们 →',
+
+      'products.v1.label': '人形机器人',
+      'products.v1.title': '什么是<br><span class="grad-text">人形机器人？</span>',
+      'products.v1.desc': '人形机器人拥有类似人类的身体：头部、躯干、双臂和双腿。这种外形让它能在为人设计的环境中工作，例如穿过门口、使用普通工具、与顾客面对面交流。本页的 3D 概念图展示了它的基本构成。',
+      'products.v1.bullet1': '头部：显示屏面部、摄像头与传感器，用于观察与互动',
+      'products.v1.bullet2': '双手：灵巧的手指，可抓握和操作日常物品',
+      'products.v1.bullet3': '关节：肩、肘、髋、膝部的电机执行器',
+      'products.v1.bullet4': '躯干：AI“大脑”（计算单元）与电池组',
+      'products.v1.cta': '咨询机器人方案 →',
+      'products.v1.galleryTitle': '全方位视角',
+      'products.v1.cap1': '正面',
+      'products.v1.cap2': '侧面',
+      'products.v1.cap3': '背面',
+      'products.v1.cap4': '头部与传感器',
+      'products.v1.cap5': '灵巧机械手',
+      'products.v1.cap6': '肩部与肘部执行器',
+      'products.v1.explodedTitle': '人形机器人内部：爆炸视图',
+      'products.v1.note': '示意性 3D 概念图，用于说明人形机器人的工作原理，并非特定产品。',
 
       'cta.title': '不确定<br><span class="grad-text">哪种方案适合您?</span>',
       'cta.desc': '向我们的团队简单介绍一下您的业务,我们会帮您找到合适的 AI 解决方案 —— 没有压力,只是一次交流。',
