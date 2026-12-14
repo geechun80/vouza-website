@@ -2358,7 +2358,13 @@
     ZH['mab.book'] = '预约';
     ZH['mab.products'] = '产品';
 
+    /* Chinese browser-tab title and meta description (link previews read the static English tags) */
+    var ZH_META = {"t": "Vouza 招聘 — 加入我们的团队", "d": "加入 Vouza。我们正在招聘销售、财务、运营与人事人才，将 AI、机器人与智能门禁系统带给东南亚各地的企业。"};
     function applyLang(lang) {
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (!window.__enMeta) window.__enMeta = { t: document.title, d: metaDesc ? metaDesc.getAttribute('content') : '' };
+      document.title = lang === 'zh' ? ZH_META.t : window.__enMeta.t;
+      if (metaDesc) metaDesc.setAttribute('content', lang === 'zh' ? ZH_META.d : window.__enMeta.d);
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
         var key = el.getAttribute('data-i18n');

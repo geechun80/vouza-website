@@ -2633,7 +2633,13 @@
     };
     window.__vouzaNewsStrings = NEWS_STRINGS;
 
+    /* Chinese browser-tab title and meta description (link previews read the static English tags) */
+    var ZH_META = {"t": "Vouza 产品 — WhatsApp AI、AI 智能助手与智能门禁", "d": "了解 Vouza 的产品：AI 智能助手、WhatsApp AI、AI 驱动的网站设计、智能车牌识别门禁、智能骨灰龛安防与 AI 实施顾问服务。"};
     function applyLang(lang) {
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (!window.__enMeta) window.__enMeta = { t: document.title, d: metaDesc ? metaDesc.getAttribute('content') : '' };
+      document.title = lang === 'zh' ? ZH_META.t : window.__enMeta.t;
+      if (metaDesc) metaDesc.setAttribute('content', lang === 'zh' ? ZH_META.d : window.__enMeta.d);
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
         var key = el.getAttribute('data-i18n');
